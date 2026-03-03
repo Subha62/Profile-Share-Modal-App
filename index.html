@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile Share Modal | Subhadip</title>
+  <link rel="shortcut icon" href="./assets/share-app-icon.webp" type="image/x-icon">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+  <!--Top level Wrapper-->
+
+  <div class="wrapper">
+
+    <!--Circles-->
+    <div class="circle1"></div>
+    <div class="circle2"></div>
+
+
+    <!--wrapper-->
+    <div class="card-wrapper">
+      <!--image-->
+      <div>
+        <img src="./assets/My photo.jpg" alt="user" />
+      </div>
+
+      <div class="user-name">
+        <h2>SUBHADIP BERA</h2>
+      </div>
+
+      <div class="desigination">
+        <h3>Mern Stack Devloper,Engineer</h3>
+      </div>
+
+      <div class="button-grp">
+
+        <button onclick="openModal()" class="btn-share btn-card">
+          <i class="fa-solid fa-share"></i>
+          <span>Share My Profile</span>
+        </button>
+
+
+        <button class="btn-follow btn-card">
+
+          Follow Me
+        </button>
+      </div>
+
+
+
+    </div>
+
+    <!--Modal Component-->
+    <div class="modal">
+      <div class="modal-header">
+        <h1>Share My Profile</h1>
+
+        <i onclick="closeModal()" class="fa-solid fa-xmark close"></i>
+      </div>
+
+      <hr>
+
+      <h3>Share this via</h3>
+
+      <div class="icon-container">
+
+        <a href="https://www.facebook.com/subhadip.bera.108889" class="icon" id="facebook" target="_blank">
+          <i class="fa-brands fa-facebook"></i>
+        </a>
+
+        <a href="https://t.me/Subhadip62" class="icon" id="telegram" target="_blank">
+          <i class="fa-brands fa-telegram"></i>
+        </a>
+
+        <a href="https://web.whatsapp.com/" class="icon" id="whatsapp" target="_blank">
+          <i class="fa-brands fa-whatsapp"></i>
+        </a>
+
+        <a href="https://www.instagram.com/_subhadip_bera_?utm_source=qr&igsh=NGNxNHg4dGJxdHU=" class="icon" id="instagram" target="_blank">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+
+      </div>
+    </div>
+
+    <!--Overlay-->
+
+    <div class="overlay" onclick="closeModal()"></div>
+
+    <!--Add index.js-->
+    <script src="./index.js"></script>
+</body>
+
+</html>
